@@ -1,0 +1,23 @@
+Git:
+  installing git: [https://git-scm.com/](https://git-scm.com/)  
+  github help: [https://help.github.com/categories/writing-on-github/](https://help.github.com/categories/writing-on-github/)  
+
+Node:
+  Installing Node (several options):  
+
+   installer from nodejs.org: [https://nodejs.org/en/](https://nodejs.org/en/)
+
+  node version manager (preferred if you're on MacOS):  
+    make sure xcode cli tools have been installed: `xcode-select --install`  
+
+    [https://github.com/creationix/nvm](https://github.com/creationix/nvm)  
+
+    `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`
+
+    or
+
+    `wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`
+
+    [https://github.com/coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows) (for Windows)
+
+    [https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases) (for setup executable)
