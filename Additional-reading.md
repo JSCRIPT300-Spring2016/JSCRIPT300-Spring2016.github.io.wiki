@@ -1,0 +1,1 @@
+The following is a list of recommended reading that I will update as the course progresses.
