@@ -8,11 +8,13 @@ Node:
    installer from nodejs.org: [https://nodejs.org/en/](https://nodejs.org/en/)
 
   node version manager (preferred if you're on MacOS):  
-    make sure xcode cli tools have been installed: `xcode-select --install`  
+    make sure xcode cli tools have been installed: 
+
+    `xcode-select --install`  
 
     [https://github.com/creationix/nvm](https://github.com/creationix/nvm)  
 
-    `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`
+    `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`  
 
     or
 
