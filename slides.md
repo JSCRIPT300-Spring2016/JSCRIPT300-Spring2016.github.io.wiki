@@ -1,1 +1,1 @@
-Developer Habits and Best Practices
+Week 1: Developer Habits and Best Practices
