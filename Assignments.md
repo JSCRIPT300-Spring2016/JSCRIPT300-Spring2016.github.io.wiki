@@ -1,0 +1,2 @@
+Week 1:
+  [Module_1](https://github.com/JSCRIPT300-Spring2016/Module_1) (configuring Eslint and linting a file)
