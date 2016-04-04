@@ -12,14 +12,14 @@ Node:
 
     `xcode-select --install`  
 
-    [https://github.com/creationix/nvm](https://github.com/creationix/nvm)  
+  [https://github.com/creationix/nvm](https://github.com/creationix/nvm)  
 
     `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`  
 
-    or
+  or
 
     `wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`
 
-    [https://github.com/coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows) (for Windows)
+  [https://github.com/coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows) (for Windows)
 
-    [https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases) (for setup executable)
+  [https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases) (for setup executable)
