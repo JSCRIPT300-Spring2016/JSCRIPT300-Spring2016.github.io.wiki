@@ -1,8 +1,8 @@
-***Git:  
+**Git:**    
   installing git: [https://git-scm.com/](https://git-scm.com/)  
   github help: [https://help.github.com/categories/writing-on-github/](https://help.github.com/categories/writing-on-github/)  
 
-***Node:  
+**Node:**  
   Installing Node (several options):  
 
    installer from nodejs.org: [https://nodejs.org/en/](https://nodejs.org/en/)
