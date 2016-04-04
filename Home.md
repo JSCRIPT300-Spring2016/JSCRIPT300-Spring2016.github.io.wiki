@@ -4,5 +4,6 @@ Welcome to the JSCRIPT300-Spring2016.github.io wiki! Here you can find links to 
 * [recordings](recordings)  
 * [slides](slides)
 * [resources](resources)
+* [additional reading](additional reading)
 
 
