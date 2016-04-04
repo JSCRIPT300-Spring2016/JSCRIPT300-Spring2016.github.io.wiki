@@ -10,15 +10,15 @@ Node:
   node version manager (preferred if you're on MacOS):  
     make sure xcode cli tools have been installed: 
 
-    `xcode-select --install`  
+    xcode-select --install  
 
   [https://github.com/creationix/nvm](https://github.com/creationix/nvm)  
 
-    `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`  
+    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash  
 
   or
 
-    `wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash`
+    wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
 
   [https://github.com/coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows) (for Windows)
 
