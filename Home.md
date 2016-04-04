@@ -3,5 +3,6 @@ Welcome to the JSCRIPT300-Spring2016.github.io wiki! Here you can find links to 
 * [assignments](assignments)  
 * [recordings](recordings)  
 * [slides](slides)
+* [resources](resources)
 
 
