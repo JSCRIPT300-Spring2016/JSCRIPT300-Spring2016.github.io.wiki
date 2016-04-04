@@ -23,3 +23,9 @@
   [https://github.com/coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows) (for Windows)
 
   [https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases) (for setup executable)
+
+**ESLint:**  
+
+  [http://eslint.org/](http://eslint.org/)
+  
+  Sitepoint [article](https://www.smashingmagazine.com/2015/09/eslint-the-next-generation-javascript-linter/) from the creator of ESLint, Nicholas Zakas
