@@ -1,4 +1,4 @@
-Week 1  
+[Week 1](http://uweoconnect.extn.washington.edu/p1mubmxjmtt/) 
 Week 2  
 Week 3  
 Week 4  
