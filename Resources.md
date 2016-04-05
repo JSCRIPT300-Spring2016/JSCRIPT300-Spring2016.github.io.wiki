@@ -27,5 +27,15 @@
 **ESLint:**  
 
   [http://eslint.org/](http://eslint.org/)
+
+  installing:
+
+    npm install -g eslint  
+
+  [http://eslint.org/demo/](http://eslint.org/demo/) (online tool)
+
+  to create configuration (.eslintrc) file:  
+
+    eslint --init 
   
   Sitepoint [article](https://www.smashingmagazine.com/2015/09/eslint-the-next-generation-javascript-linter/) from the creator of ESLint, Nicholas Zakas
