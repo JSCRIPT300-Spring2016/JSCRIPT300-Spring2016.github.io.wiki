@@ -1,6 +1,7 @@
 **Git:**    
   installing git: [https://git-scm.com/](https://git-scm.com/)  
   github help: [https://help.github.com/categories/writing-on-github/](https://help.github.com/categories/writing-on-github/)  
+  [git workflow](git workflow) for working on and submitting homework
 
 **Node:**  
   Installing Node (several options):  
