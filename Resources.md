@@ -44,3 +44,7 @@
 **JavaScript:**
 
   [MDN](https://developer.mozilla.org/en-US/) - the Mozilla Developer Network should be your first source of documentation for JavaScript online - avoid W3Schools search results and prefer MDN instead
+
+**MVC:**
+
+  [TodoMVC](http://todomvc.com/) - online resource created by Addy Osmani to demonstrate approaches to a building a simple Todo app using various JavaScript frameworks.
