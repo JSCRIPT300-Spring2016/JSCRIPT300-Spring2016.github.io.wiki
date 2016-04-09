@@ -40,3 +40,7 @@
     eslint --init 
   
   Sitepoint [article](https://www.smashingmagazine.com/2015/09/eslint-the-next-generation-javascript-linter/) from the creator of ESLint, Nicholas Zakas
+
+**JavaScript:**
+
+  [MDN](https://developer.mozilla.org/en-US/) - the Mozilla Developer Network should be your first source of documentation for JavaScript online - avoid W3Schools search results and prefer MDN instead
