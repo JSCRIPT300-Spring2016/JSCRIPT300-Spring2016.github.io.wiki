@@ -2,15 +2,16 @@ The following is a list of recommended reading that I will update as the course 
 
 **Git:**
 
-  [Pro Git](https://git-scm.com/book/en/v2) (free, online) 
+  [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon (free, online) 
 
 **JavaScript:**
 
-  [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) (free, online)
+  [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) by Kyle Simpson (free, online)  
+  [Principles of Object Oriented JavaScript](http://www.amazon.com/Principles-Object-Oriented-JavaScript-Nicholas-Zakas/dp/1593275404/ref=sr_1_1?s=books&ie=UTF8&qid=1459762690&sr=1-1&keywords=the+principles+of+object-oriented+javascript) by Nicholas Zakas (link to purchase on Amazon)
 
 **Backbone:**
 
-  [Backbone Fundamentals](https://addyosmani.com/backbone-fundamentals/)  (free, online)
+  [Backbone Fundamentals](https://addyosmani.com/backbone-fundamentals/) by Addy Osmani (free, online)
 
 
   
