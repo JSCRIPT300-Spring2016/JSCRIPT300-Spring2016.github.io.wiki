@@ -49,3 +49,7 @@
 **MVC:**
 
   [TodoMVC](http://todomvc.com/) - online resource created by Addy Osmani to demonstrate approaches to a building a simple Todo app using various JavaScript frameworks.
+
+**Module Pattern:**
+
+  [Mastering the Module Pattern](https://toddmotto.com/mastering-the-module-pattern/) - article breaking down, in detail, the module pattern
