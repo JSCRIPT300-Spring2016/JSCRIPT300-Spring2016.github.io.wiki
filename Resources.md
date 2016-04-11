@@ -2,7 +2,7 @@
   installing git: [https://git-scm.com/](https://git-scm.com/)  
   github help: [https://help.github.com/categories/writing-on-github/](https://help.github.com/categories/writing-on-github/)  
   [git workflow](git workflow) for working on and submitting homework  
-  [slide-deck](https://github.com/JSCRIPT300-Spring2016/slides/blob/master/Git_basics.pdf) on Git Basics
+  [slide-deck](http://slides.com/kinakuta/deck?token=lKxtESo0) on Git Basics
 
 **Node:**  
   Installing Node (several options):  
