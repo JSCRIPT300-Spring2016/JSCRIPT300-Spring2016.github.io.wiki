@@ -1,5 +1,5 @@
 [Week 1](http://uweoconnect.extn.washington.edu/p1mubmxjmtt/)  
-Week 2  
+[Week 2](http://uweoconnect.extn.washington.edu/p2r92ik6pex/)  
 Week 3  
 Week 4  
 Week 5  
