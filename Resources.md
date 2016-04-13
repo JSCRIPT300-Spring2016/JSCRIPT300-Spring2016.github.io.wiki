@@ -53,3 +53,7 @@
 **Module Pattern:**
 
   [Mastering the Module Pattern](https://toddmotto.com/mastering-the-module-pattern/) - article breaking down, in detail, the module pattern
+
+**JavaScript Scope:**
+
+  [Everything you wanted to know about JavaScript Scope](https://toddmotto.com/everything-you-wanted-to-know-about-javascript-scope/)
