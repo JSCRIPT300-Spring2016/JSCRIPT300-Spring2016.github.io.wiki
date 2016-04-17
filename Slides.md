@@ -3,7 +3,10 @@ These are links to the slides online. For access to a .pdf version of the slide 
 Week 1: [Developer Habits and Best Practices](http://slides.com/kinakuta/modern-web-applications?token=z--LUMUx)  
 Week 2: 
 * [Objects and Arrays](http://slides.com/kinakuta/deck-3?token=hvceZ2Vi)  
-* [Functions, Scope, and Closures](http://slides.com/kinakuta/deck-4?token=2BbCWC23)
+* [Functions, Scope, and Closures](http://slides.com/kinakuta/deck-4?token=2BbCWC23)  
+Week 3:
+* [Intro to Node](http://slides.com/kinakuta/deck-5?token=YrCJXyt-)
+* [Modules in Node](http://slides.com/kinakuta/deck-6?token=hFAo72Hx)
 
 extras:
 
