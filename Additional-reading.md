@@ -19,6 +19,10 @@ The following is a list of recommended reading that I will update as the course 
 
   [Backbone.js Testing](http://www.amazon.com/Backbone-js-Testing-Ryan-Roemer/dp/178216524X/ref=sr_1_1?s=books&ie=UTF8&qid=1459762747&sr=1-1&keywords=Backbone+testing) by Ryan Roemer (link to purchase on Amazon)
 
+**Node:**
+
+  [Practical Node.js](http://www.amazon.com/gp/product/1430265957/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1430265957&linkCode=as2&tag=levelupself-20&linkId=BT4GYATJTDNMFZPK) by Azat Mardan (link to purchase on Amazon)
+
 
   
 
