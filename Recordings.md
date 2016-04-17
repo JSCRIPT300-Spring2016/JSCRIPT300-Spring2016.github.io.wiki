@@ -8,3 +8,7 @@ Week 7
 Week 8  
 Week 9  
 Week 10  
+
+**Homework review**
+
+[Module_1](http://uweoconnect.extn.washington.edu/p5uwriow55r/)
