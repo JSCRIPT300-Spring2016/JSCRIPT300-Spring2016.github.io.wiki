@@ -26,6 +26,10 @@
 
   [https://github.com/coreybutler/nvm-windows/releases](https://github.com/coreybutler/nvm-windows/releases) (for setup executable)
 
+  [Node documentation](https://nodejs.org/en/docs/)
+
+
+
 **ESLint:**  
 
   [http://eslint.org/](http://eslint.org/)
