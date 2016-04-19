@@ -1,6 +1,6 @@
 [Week 1](http://uweoconnect.extn.washington.edu/p1mubmxjmtt/)  
 [Week 2](http://uweoconnect.extn.washington.edu/p2r92ik6pex/)  
-Week 3  
+[Week 3](http://uweoconnect.extn.washington.edu/p3jly0ctgg1/) (sorry, didn't start recording at the start - thanks Brice!)  
 Week 4  
 Week 5  
 Week 6  
