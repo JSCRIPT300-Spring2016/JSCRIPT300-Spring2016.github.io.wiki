@@ -18,10 +18,10 @@ Workflow for using github to submit homework and final project
     `git add <filename>`
 
   10. commit your changes:
-     git commit filename
+     git commit
      then fill out commit message, type :wq and enter
      or
-     git commit -m filename 'commit message'
+     git commit -m 'commit message'
   11. push your changes to your github repo that you cloned from:
      git push origin master
   12. initiate a pull request by clicking the "New pull request" button from your github repo. The "base" fork should be the original assignment repository, and the "head" fork should be your fork of that repository. 
