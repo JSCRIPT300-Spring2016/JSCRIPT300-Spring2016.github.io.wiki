@@ -10,6 +10,8 @@ Week 3:
 * [Intro to Node](http://slides.com/kinakuta/deck-5?token=YrCJXyt-)
 * [Modules in Node](http://slides.com/kinakuta/deck-6?token=hFAo72Hx)
 
+Week 4: [REST and Intro to Express](http://slides.com/kinakuta/deck-8?token=ttshhrWJ)
+
 extras:
 
 [Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)
