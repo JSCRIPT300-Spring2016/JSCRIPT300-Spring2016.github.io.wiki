@@ -14,4 +14,5 @@ Week 4: [REST and Intro to Express](http://slides.com/kinakuta/deck-8?token=ttsh
 
 extras:
 
-[Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)
+[Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)  
+[Grunt](http://slides.com/kinakuta/deck-7?token=iwmwvtfU)
