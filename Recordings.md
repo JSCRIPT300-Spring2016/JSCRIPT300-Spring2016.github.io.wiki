@@ -11,4 +11,5 @@ Week 10
 
 **Homework review**
 
-[Module_1](http://uweoconnect.extn.washington.edu/p5uwriow55r/)
+[Module_1](http://uweoconnect.extn.washington.edu/p5uwriow55r/)  
+[Module_2](http://uweoconnect.extn.washington.edu/p93j4182vs0/)
