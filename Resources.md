@@ -58,6 +58,8 @@
 
   [Mastering the Module Pattern](https://toddmotto.com/mastering-the-module-pattern/) - article breaking down, in detail, the module pattern
 
+  [exports vs module.exports in CommonJS modules](http://www.hacksparrow.com/node-js-exports-vs-module-exports.html) - details the differences between these two terms when dealing with Node modules
+
 **JavaScript Scope:**
 
   [Everything you wanted to know about JavaScript Scope](https://toddmotto.com/everything-you-wanted-to-know-about-javascript-scope/)
