@@ -23,6 +23,10 @@ The following is a list of recommended reading that I will update as the course 
 
   [Practical Node.js](http://www.amazon.com/gp/product/1430265957/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1430265957&linkCode=as2&tag=levelupself-20&linkId=BT4GYATJTDNMFZPK) by Azat Mardan (link to purchase on Amazon)
 
+**Express:**
+
+  [Pro Express](http://www.amazon.com/Pro-Express-js-Node-js-Framework-Development/dp/1484200381/ref=sr_1_3?ie=UTF8&qid=1461632361&sr=8-3&keywords=expressjs) by Azat Mardan (link to purchase on Amazon)
+
 
   
 
