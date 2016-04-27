@@ -25,7 +25,8 @@ The following is a list of recommended reading that I will update as the course 
 
 **Express:**
 
-  [Pro Express](http://www.amazon.com/Pro-Express-js-Node-js-Framework-Development/dp/1484200381/ref=sr_1_3?ie=UTF8&qid=1461632361&sr=8-3&keywords=expressjs) by Azat Mardan (link to purchase on Amazon)
+  [Pro Express.js](http://www.amazon.com/Pro-Express-js-Node-js-Framework-Development/dp/1484200381/ref=sr_1_3?ie=UTF8&qid=1461632361&sr=8-3&keywords=expressjs) by Azat Mardan (link to purchase on Amazon)  
+  [Express in Action](http://www.amazon.com/Express-Action-Writing-building-applications/dp/1617292427/ref=sr_1_1?ie=UTF8&qid=1461731078&sr=8-1&keywords=Express+in+Action) by Evan M Hahn (link to purchase on Amazon)
 
 
   
