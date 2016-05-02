@@ -28,7 +28,10 @@
 
   [Node documentation](https://nodejs.org/en/docs/)
 
-  [Express api documentation](http://expressjs.com/en/4x/api.html)
+**Express:**
+
+  [Express api documentation](http://expressjs.com/en/4x/api.html)  
+  [body-parser documentation](https://github.com/expressjs/body-parser)
 
 **ESLint:**  
 
