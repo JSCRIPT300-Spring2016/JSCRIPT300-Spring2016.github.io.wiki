@@ -31,7 +31,7 @@
 **Express:**
 
   [Express api documentation](http://expressjs.com/en/4x/api.html)  
-  [body-parser documentation](https://github.com/expressjs/body-parser)
+  [body-parser middleware documentation](https://github.com/expressjs/body-parser)
 
 **ESLint:**  
 
