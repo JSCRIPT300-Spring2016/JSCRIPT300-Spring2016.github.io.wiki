@@ -12,6 +12,8 @@ Week 3:
 
 Week 4: [REST and Intro to Express](http://slides.com/kinakuta/deck-8?token=ttshhrWJ)
 
+Week 5: [REST API's continued](http://slides.com/kinakuta/deck-9?token=7P79fPdp)
+
 extras:
 
 [Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)  
