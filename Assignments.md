@@ -7,5 +7,7 @@ Week 3:
 * [Module_3](https://github.com/JSCRIPT300-Spring2016/Module_3) (building node Modules and a node server)
 * [Final Project proposal](https://github.com/JSCRIPT300-Spring2016/Final_Project) (a written proposal for final project)
 
-Week 4:
+Week 4: [Module_4](https://github.com/JSCRIPT300-Spring2016/Module_4) (building an Express server)
+
+Week 5: [Module_5](https://github.com/JSCRIPT300-Spring2016/Module_5) (adding POST and DELETE routes, refactoring using Express routers)
 
