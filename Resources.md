@@ -28,6 +28,8 @@
 
   [Node documentation](https://nodejs.org/en/docs/)
 
+  [fixing npm permissions](https://docs.npmjs.com/getting-started/fixing-npm-permissions)
+
 **Express:**
 
   [Express api documentation](http://expressjs.com/en/4x/api.html)  
