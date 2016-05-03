@@ -2,7 +2,7 @@
 [Week 2](http://uweoconnect.extn.washington.edu/p2r92ik6pex/)  
 [Week 3](http://uweoconnect.extn.washington.edu/p3jly0ctgg1/) (sorry, didn't start recording at the start)  
 [Week 4](http://uweoconnect.extn.washington.edu/p1eotl5hsui/)  
-Week 5  
+[Week 5](http://uweoconnect.extn.washington.edu/p2ycae5xhrt/)  
 Week 6  
 Week 7  
 Week 8  
