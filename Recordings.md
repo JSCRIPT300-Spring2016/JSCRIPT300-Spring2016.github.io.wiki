@@ -14,3 +14,4 @@ Week 10
 [Module_1](http://uweoconnect.extn.washington.edu/p5uwriow55r/)  
 [Module_2](http://uweoconnect.extn.washington.edu/p93j4182vs0/)  
 [Module_3](http://uweoconnect.extn.washington.edu/p235br1iyn4/)  
+[Module_4](http://uweoconnect.extn.washington.edu/p3kbgsuefhd/)
