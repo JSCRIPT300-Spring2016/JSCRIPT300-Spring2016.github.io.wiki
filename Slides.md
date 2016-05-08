@@ -14,6 +14,8 @@ Week 4: [REST and Intro to Express](http://slides.com/kinakuta/deck-8?token=ttsh
 
 Week 5: [REST API's continued](http://slides.com/kinakuta/deck-9?token=7P79fPdp)
 
+Week 6: [MongoDB and Mongoose](http://slides.com/kinakuta/deck-10?token=mIjyUCbk)
+
 extras:
 
 [Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)  
