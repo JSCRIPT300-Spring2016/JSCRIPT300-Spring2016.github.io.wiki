@@ -1,4 +1,4 @@
-Installing MongoDB on MacOS:
+**Installing MongoDB on MacOS:**
 
 These instructions are based on the [Youtube video](https://youtu.be/_WJ8m5QHvwc) created by MongoDB
 
@@ -29,7 +29,7 @@ These instructions are based on the [Youtube video](https://youtu.be/_WJ8m5QHvwc
 25. Change to your home directory by typing cd ~
 26. Type mongod and you should see mongo start up again.
 
-Installing MongoDB on Windows
+**Installing MongoDB on Windows:**
 
 These instructions are based on the [Youtube video](https://youtu.be/sBdaRlgb4N8) created by MongoDB
 
