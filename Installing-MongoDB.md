@@ -6,7 +6,7 @@ These instructions are based on the [Youtube video](https://youtu.be/_WJ8m5QHvwc
 2. Scroll down to where it says "Download and Run MongoDB Yourself"
 3. Click the Download (TGZ) link to get the tarball onto your computer.
 4. After it completes downloading, go to your terminal and switch to the Downloads directory: cd ~/Downloads
-5. Un-tar the file by typing: tar xvf mongodb-osx-x86_64-3.0.2.tgz and hitting enter
+5. Un-tar the file by typing: tar xvf mongodb-osx-x86_64-3.2.6.tgz and hitting enter
 6. That will expand the tarball and you'll see a bunch of files expand in-place.
 7. Change to the bin directory: cd bin
 8. If you do an ls in this directory, you should see the mongo files, specifically you want to see mongo and mongod
