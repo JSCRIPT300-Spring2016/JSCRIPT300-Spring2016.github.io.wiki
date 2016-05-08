@@ -50,4 +50,4 @@ These instructions are based on the [Youtube video](https://youtu.be/sBdaRlgb4N8
 15. Click OK, then OK again.
 16. Open up a new shell/command prompt and type md \data, then md \data\db
 17. Type mongod and hit return - you should see mongodb start up with it finally stating it's waiting for connections on port 27017
-18. Open another shell/command prompt and type mongo - you should see MongoDB shell version 3.0.2 connecting to: test with a > and cursor.
+18. Open another shell/command prompt and type mongo - you should see MongoDB shell version 3.2.6 connecting to: test with a > and cursor.
