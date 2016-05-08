@@ -40,7 +40,7 @@ These instructions are based on the [Youtube video](https://youtu.be/sBdaRlgb4N8
 5. Accept the licensing agreement and click next. 
 6. Pick the Complete install and click Install - click yes when it wants you to confirm.
 7. Click Finish when prompted. 
-8. The installer installed MongoDB in C:\Program Files\MongoDB\Server\3.0.2\bin
+8. The installer installed MongoDB in C:\Program Files\MongoDB\Server\3.2.6\bin
 9. You should see a bunch of executables in this directory, mongo and mongod being the two you're most interested in.
 10. Click on the start button, got to System, and click on Advanced System Settings
 11. On the Advanced tab, click on Environment Variables
