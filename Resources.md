@@ -79,4 +79,6 @@
 
   [Mongoskin](https://github.com/kissjs/node-mongoskin) - another ODM that has gained a lot of popularity over the last year.
 
+  [Robomongo](https://robomongo.org/) - MongoDB manager (GUI)
+
   Database as a service options: [mLab](https://mlab.com/) and [compose.io](https://compose.io/) offer limited, free hosting options that can be used to develop and test your application before deploying to production.
