@@ -2,6 +2,8 @@
 
 These instructions are based on the [Youtube video](https://youtu.be/_WJ8m5QHvwc) created by MongoDB
 
+**update:** [installation instructions](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) from the MongoDB documentation
+
 1. Find the download page: https://www.mongodb.org/downloads
 2. Scroll down to where it says "Download and Run MongoDB Yourself"
 3. Click the Download (TGZ) link to get the tarball onto your computer.
@@ -31,7 +33,9 @@ These instructions are based on the [Youtube video](https://youtu.be/_WJ8m5QHvwc
 
 **Installing MongoDB on Windows:**
 
-These instructions are based on the [Youtube video](https://youtu.be/sBdaRlgb4N8) created by MongoDB
+These instructions are based on the [Youtube video](https://youtu.be/sBdaRlgb4N8) created by MongoDB  
+
+**update:** [installation instructions](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) from the MongoDB documentation
 
 1. Find the download page: https://www.mongodb.org/downloads
 2. Scroll down to where it says "Download and Run MongoDB Yourself"
