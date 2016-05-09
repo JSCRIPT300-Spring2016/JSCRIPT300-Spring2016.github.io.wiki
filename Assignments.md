@@ -11,3 +11,5 @@ Week 4: [Module_4](https://github.com/JSCRIPT300-Spring2016/Module_4) (building 
 
 Week 5: [Module_5](https://github.com/JSCRIPT300-Spring2016/Module_5) (adding POST and DELETE routes, refactoring using Express routers)
 
+Week 6: [Module_6](https://github.com/JSCRIPT300-Spring2016/Module_6) (using MongoDB and Mongoose for data persistence)
+
