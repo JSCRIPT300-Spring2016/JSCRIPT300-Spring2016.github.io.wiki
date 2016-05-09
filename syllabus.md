@@ -33,31 +33,36 @@ URL/user parameter parsing.
 Body parser and parsing form data.
 Assignment: build routes for REST API.
 
-**Module 5:** Introduction to client-side MV*  
+**Module 5:** REST API's continued  
+Adding POST, PUT, and DELTE routes  
+Refactoring routes
+Building sub-applications with Express Routers
+
+**Module 6:** MongoDB
+Basic introduction to MongoDB
+Using Mongoose, the official ODM of MongoDB
+
+**Module 7:** Introduction to client-side MV*  
 
 Breaking down the MVC pattern
 Architecture of a single-page application – introducing Backbone
 Models and Collections
-Views and templating with Underscore
-Assignment: build the models/collections and hook them up to the REST API
 
-**Module 6:** Routing and History  
+**Module 8:** Continuing Backbone with Views
+
+Views and organizing the Backbone application
+
+**Module 9:** Routing and History  
 
 Building backbone routers
 Using history and pushState.
-Assignment: build the application views and wire them up to models/collections.
  
-**Module 7:** Unit Testing  
+**Module 10:** Unit Testing  
 
 Mocha
 Chai
 Sinon
-Grunt integration
 Setting up client-side testing.
-
-**Module 8:** Performance  
-
-Performance testing and tuning using Webpagetest
 
 Student Assessment:
 Students will complete several homework assignments, most of which will be used as building blocks for a project to be completed by the end of the course. Individual homework assignments will account for 60% of the student’s total grade. The completed project will account for the remaining 40%. The student must attend at least 80% of the course sessions (8 of 10.) Homework assigned in a given week is due the following week on Thursday by 7pm.
