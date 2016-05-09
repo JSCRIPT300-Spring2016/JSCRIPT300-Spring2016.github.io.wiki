@@ -76,3 +76,5 @@
   [MongoDB online training](https://university.mongodb.com/courses) - certification available
 
   [Mongoose](http://mongoosejs.com/index.html) - homepage for the official ODM of MongoDB
+
+  Database as a service options: [mLab](https://mlab.com/) and [compose.io](https://compose.io/) offer limited, free hosting options that can be used to develop and test your application before deploying to production.
