@@ -13,3 +13,11 @@ Week 5: [Module_5](https://github.com/JSCRIPT300-Spring2016/Module_5) (adding PO
 
 Week 6: [Module_6](https://github.com/JSCRIPT300-Spring2016/Module_6) (using MongoDB and Mongoose for data persistence)
 
+Week 7: no homework
+
+Week 8: Module_8 Backbone
+
+Week 9: no homework
+
+Week 10: final project due
+
