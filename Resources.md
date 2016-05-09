@@ -74,3 +74,5 @@
   [MongoDB documentation](https://docs.mongodb.com/manual/?_ga=1.90637466.1662536208.1462649835)
 
   [MongoDB online training](https://university.mongodb.com/courses) - certification available
+
+  [Mongoose](http://mongoosejs.com/index.html) - homepage for the official ODM of MongoDB
