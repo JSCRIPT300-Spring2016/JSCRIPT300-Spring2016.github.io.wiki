@@ -77,4 +77,6 @@
 
   [Mongoose](http://mongoosejs.com/index.html) - homepage for the official ODM of MongoDB
 
+  [Mongoskin](https://github.com/kissjs/node-mongoskin) - another ODM that has gained a lot of popularity over the last year.
+
   Database as a service options: [mLab](https://mlab.com/) and [compose.io](https://compose.io/) offer limited, free hosting options that can be used to develop and test your application before deploying to production.
