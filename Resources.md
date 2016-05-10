@@ -81,4 +81,6 @@
 
   [MongoDB Admin UIS](https://docs.mongodb.com/ecosystem/tools/administration-interfaces/) - MongoDB managers (GUI)
 
+  [Mongo shell quick reference](https://docs.mongodb.com/manual/reference/mongo-shell/)
+
   Database as a service options: [mLab](https://mlab.com/) and [compose.io](https://compose.io/) offer limited, free hosting options that can be used to develop and test your application before deploying to production.
