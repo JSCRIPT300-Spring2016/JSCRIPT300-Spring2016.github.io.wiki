@@ -86,4 +86,7 @@
   Database as a service options: [mLab](https://mlab.com/) and [compose.io](https://compose.io/) offer limited, free hosting options that can be used to develop and test your application before deploying to production.
 
 [Backbone.js](http://backbonejs.org/) - homepage for the library  
-[Backbone.js annotated source](http://backbonejs.org/docs/backbone.html) - excellent side-by-side annotation of the un-minified source code.
+[Backbone.js annotated source](http://backbonejs.org/docs/backbone.html) - excellent side-by-side annotation of the un-minified source code.  
+[Underscore.js](http://underscorejs.org/) - homepage for the utility library  
+[Underscore.js annotated source](http://underscorejs.org/docs/underscore.html) - excellent side-by-side annotation of the un-minified source code  
+[lodash.js](https://lodash.com/) - homepage for the alternate (and now more popular) library  
