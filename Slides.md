@@ -16,6 +16,8 @@ Week 5: [REST API's continued](http://slides.com/kinakuta/deck-9?token=7P79fPdp)
 
 Week 6: [MongoDB and Mongoose](http://slides.com/kinakuta/deck-10?token=mIjyUCbk)
 
+Week 7: [Single Page Applications & Backbone](http://slides.com/kinakuta/deck-12?token=2zunt1fW)
+
 extras:
 
 [Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)  
