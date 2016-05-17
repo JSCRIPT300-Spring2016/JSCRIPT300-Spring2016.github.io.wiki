@@ -30,6 +30,8 @@
 
   [fixing npm permissions](https://docs.npmjs.com/getting-started/fixing-npm-permissions)
 
+  [running Node in debug mode](https://nodejs.org/api/debugger.html)
+
 **Express:**
 
   [Express api documentation](http://expressjs.com/en/4x/api.html)  
