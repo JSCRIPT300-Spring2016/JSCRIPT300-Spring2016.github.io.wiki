@@ -18,6 +18,10 @@ Week 6: [MongoDB and Mongoose](http://slides.com/kinakuta/deck-10?token=mIjyUCbk
 
 Week 7: [Single Page Applications & Backbone](http://slides.com/kinakuta/deck-12?token=2zunt1fW)
 
+Week 8:
+* [Backbone Collections](http://slides.com/kinakuta/deck-13?token=A7i0Mwak)  
+* [Backbone Views]
+
 extras:
 
 [Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)  
