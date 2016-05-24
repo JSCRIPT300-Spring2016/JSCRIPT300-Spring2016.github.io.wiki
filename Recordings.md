@@ -5,7 +5,7 @@
 [Week 5](http://uweoconnect.extn.washington.edu/p2ycae5xhrt/)  
 [Week 6](http://uweoconnect.extn.washington.edu/p5xquo8lf1q/)  
 [Week 7](http://uweoconnect.extn.washington.edu/p7o4ryi3k29/)   
-Week 8  
+[Week 8](http://uweoconnect.extn.washington.edu/p1c7hu5jhvj/)    
 Week 9  
 Week 10  
 
