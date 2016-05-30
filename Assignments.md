@@ -15,7 +15,7 @@ Week 6: [Module_6](https://github.com/JSCRIPT300-Spring2016/Module_6) (using Mon
 
 Week 7: no homework
 
-Week 8: Module_8 Backbone
+Week 8: no homework
 
 Week 9: no homework
 
