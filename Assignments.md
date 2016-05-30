@@ -19,5 +19,5 @@ Week 8: Module_8 Backbone
 
 Week 9: no homework
 
-Week 10: final project due
+Week 10: the last day of class is Monday, June 13th, and the grades for the class are due 5 days after that. I'll actually be submitting those grades on the following Sunday night, meaning final projects will need to be submitted to me before then.
 
