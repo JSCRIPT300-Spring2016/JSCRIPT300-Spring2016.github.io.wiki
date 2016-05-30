@@ -1,3 +1,7 @@
+**May 29th, 2016**
+
+The last day of class is Monday, June 13th, and the grades for the class are due 5 days after that. I'll actually be submitting those grades on the following Sunday night, meaning final projects will need to be submitted to me before then.
+
 **April 17th, 2016**
 
 The homework review for Module_1 is now up and can be found in [recordings](recordings)
