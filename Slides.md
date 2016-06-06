@@ -22,7 +22,10 @@ Week 8:
 * [Backbone Collections](http://slides.com/kinakuta/deck-13?token=A7i0Mwak) 
 * [Connecting Backbone to the Server](http://slides.com/kinakuta/deck-14?token=YhqjWjw-)   
 * [Backbone Views](http://slides.com/kinakuta/deck-15?token=7cnjqj21)  
+
+Week 9:
 * [Templating](http://slides.com/kinakuta/deck-16?token=zAWDaa-N)
+* [Backbone Routers](http://slides.com/kinakuta/deck-17?token=vY03XdtR)
 
 extras:
 
