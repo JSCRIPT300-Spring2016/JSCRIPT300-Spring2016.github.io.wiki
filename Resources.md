@@ -98,3 +98,5 @@
 [Underscore.js annotated source](http://underscorejs.org/docs/underscore.html) - excellent side-by-side annotation of the un-minified source code  
 
 [lodash.js](https://lodash.com/) - homepage for the alternate (and now more popular) library  
+
+[Marionette.js](http://marionettejs.com/) - a framework that sits on top of Backbone and provides application structure as well as handling much of the view boilerplate 
