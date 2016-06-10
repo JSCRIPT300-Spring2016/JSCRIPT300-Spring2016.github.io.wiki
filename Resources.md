@@ -100,3 +100,5 @@
 [lodash.js](https://lodash.com/) - homepage for the alternate (and now more popular) library  
 
 [Marionette.js](http://marionettejs.com/) - a framework that sits on top of Backbone and provides application structure as well as handling much of the view boilerplate 
+
+[Marionette explained](http://benmccormick.org/marionette-explained/)
