@@ -101,4 +101,4 @@
 
 [Marionette.js](http://marionettejs.com/) - a framework that sits on top of Backbone and provides application structure as well as handling much of the view boilerplate 
 
-[Marionette explained](http://benmccormick.org/marionette-explained/)
+[Marionette explained](http://benmccormick.org/marionette-explained/) - one developer's explanation of the framework - why and how to use it
