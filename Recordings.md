@@ -17,3 +17,7 @@ Week 10
 [Module_4](http://uweoconnect.extn.washington.edu/p3kbgsuefhd/)  
 [Module_5](http://uweoconnect.extn.washington.edu/p6086fgyksd/)  
 [Module_6](http://uweoconnect.extn.washington.edu/p2zrbyzd1bh/)  
+
+**Final Project review**
+
+[Food Truck App high level architecture overview](http://uweoconnect.extn.washington.edu/p6j0iaqy6u0/)
