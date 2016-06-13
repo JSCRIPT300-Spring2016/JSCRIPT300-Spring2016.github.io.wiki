@@ -27,6 +27,8 @@ Week 9:
 * [Templating](http://slides.com/kinakuta/deck-16?token=zAWDaa-N)
 * [Backbone Routers](http://slides.com/kinakuta/deck-17?token=vY03XdtR)
 
+Week 10: [Unit Testing](http://slides.com/kinakuta/deck-11?token=vMNzM8Tj)
+
 extras:
 
 [Git Basics](http://slides.com/kinakuta/deck?token=lKxtESo0)  
