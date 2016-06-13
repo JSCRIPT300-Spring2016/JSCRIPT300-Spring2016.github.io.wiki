@@ -102,3 +102,9 @@
 [Marionette.js](http://marionettejs.com/) - a framework that sits on top of Backbone and provides application structure as well as handling much of the view boilerplate 
 
 [Marionette explained](http://benmccormick.org/marionette-explained/) - one developer's explanation of the framework - why and how to use it
+
+**Testing:**
+
+[Mocha.js](https://mochajs.org/) - documentation for the Mocha test runner  
+[Chai.js](http://chaijs.com/) - documentation for the Chai assertion library  
+[Sinon.js](http://sinonjs.org/) - documentation for the Sinon mock, stub, spy library
