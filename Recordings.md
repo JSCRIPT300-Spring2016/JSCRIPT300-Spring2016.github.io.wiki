@@ -7,7 +7,7 @@
 [Week 7](http://uweoconnect.extn.washington.edu/p7o4ryi3k29/)   
 [Week 8](http://uweoconnect.extn.washington.edu/p1c7hu5jhvj/)    
 [Week 9](http://uweoconnect.extn.washington.edu/p3pa4bg0af3/)   
-Week 10  
+[Week 10](http://uweoconnect.extn.washington.edu/p2l84u2rvxc/)
 
 **Homework review**
 
